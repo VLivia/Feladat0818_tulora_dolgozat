@@ -1,0 +1,14 @@
+{
+  "files.exclude": {
+    "**/target": true
+  },
+  "search.exclude": {
+    "**/target": true
+  },
+  "files.watcherExclude": {
+    "**/target/**": true
+  },
+  "java.import.exclusions": [
+    "**/target/**"
+  ]
+}
